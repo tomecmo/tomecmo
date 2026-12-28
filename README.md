@@ -16,7 +16,7 @@ You puncture latex vessels in a block of gelatine, with the ultrasound machine y
 
 ## Where it stands
 
-The previous version has been used in ECMO courses since 2025. The OneBox 2.0 is soldered and starts its firmware, and its first run with water is still to come. I plan to present the finished TOM ECMO during EuroELSO in Vienna, 28 April to 1 May 2027.
+The previous version has been used in ECMO courses since 2025. The OneBox 2.0 is soldered and starts its firmware, and its first run with water is still to come. The launch is planned for April 2027.
 
 <img src="img/board.jpg" width="100%" alt="Hand-soldered circuit board with red, green and yellow wires, fuses, a voltage converter and the ESP32-S3.">
 
